@@ -6,12 +6,12 @@ class Delux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/delux-sh/delux/releases/download/v0.3.0/delux-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c05a03f85d387b3a84eff558118d174055b0c6735bdc26ddf001032a47179151"
+      url "https://github.com/delux-sh/delux/releases/download/v0.4.0/delux-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5a3d06514a1521ab71c4faf7728c2ad34a7cddaa33f12a7bb1d070a7ef9221a7"
     end
     on_intel do
-      url "https://github.com/delux-sh/delux/releases/download/v0.3.0/delux-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "613bfe557e0dd95ecd492c086569fa9db742bed1d47d485ac58a6acefe4f49e7"
+      url "https://github.com/delux-sh/delux/releases/download/v0.4.0/delux-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "84c973e6cc8f3f7c4f777d813709503db8451e6e37256464f275e14985f600d9"
     end
   end
 
@@ -19,12 +19,12 @@ class Delux < Formula
     depends_on "openssh"
 
     on_arm do
-      url "https://github.com/delux-sh/delux/releases/download/v0.3.0/delux-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "873c3c389a65be91207661e5d6360f67cb19b407c87c11d615fae14b4f667a8b"
+      url "https://github.com/delux-sh/delux/releases/download/v0.4.0/delux-0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "edbbb937a5ca4047484e9150b109963c8cceaf72fc8cae919601948cef392893"
     end
     on_intel do
-      url "https://github.com/delux-sh/delux/releases/download/v0.3.0/delux-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d1bae5d063f5bb7cfd85177369fa944aaddfca3a1b1575590e374ea2f28edf4e"
+      url "https://github.com/delux-sh/delux/releases/download/v0.4.0/delux-0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1a2ea17868a5fc430b2d2be87ccb6fc72666e975932cc0dba912e93ebb2e2c29"
     end
   end
 
